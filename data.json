@@ -10,7 +10,7 @@
      "c": "RMY67337",
      "d": "",
      "s": "",
-     "q": "",
+     "q": "pc",
      "m": "",
      "f": "",
      "t": []
@@ -149,6 +149,11 @@
      "t": 1797623635105,
      "u": "Anthony Mendes",
      "a": "Lancement créé (15 châssis, ligne 6)"
+    },
+    {
+     "t": 1797623652121,
+     "u": "Anthony Mendes",
+     "a": "RMY67337 : qualité Pas com"
     }
    ]
   }
