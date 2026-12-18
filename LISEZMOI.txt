@@ -1,0 +1,36 @@
+SUIVI DE LANCEMENTS TRIGANO - MISE EN LIGNE (GitHub Pages, gratuit)
+
+FICHIERS A ENVOYER SUR GITHUB : index.html, logo.png, data.json
+
+1) CREER LE DEPOT
+   - github.com > New repository
+   - Nom : suivi-trigano   (si tu changes le nom, modifie la ligne
+     const REPO = "mendestoss/suivi-trigano"; au debut du script de index.html)
+   - Visibilite : Public
+   - Clique "uploading an existing file", depose les 3 fichiers, puis Commit changes
+
+2) ACTIVER LE SITE
+   - Settings > Pages
+   - Source : Deploy from a branch > branche main > dossier / (root) > Save
+   - Adresse du site (1 a 2 minutes) : https://mendestoss.github.io/suivi-trigano/
+
+3) CREER LE CODE D'ACCES (jeton)
+   - GitHub > Settings > Developer settings > Personal access tokens > Fine-grained tokens
+   - Generate new token
+   - Repository access : Only select repositories > suivi-trigano
+   - Permissions > Repository permissions > Contents : Read and write
+   - Duree : la plus longue possible, puis Generate token et copie-le
+
+4) DONNER LE CODE AUX 5 ENCADRANTS
+   - Ecran de connexion : choisir son nom + coller le jeton dans "Code d'acces"
+   - Sans code : bouton "Entrer en visiteur" (lecture seule)
+
+5) TEST RAPIDE
+   - Telephone + ordinateur, deux comptes : cree un lancement sur l'un,
+     il doit apparaitre sur l'autre en quelques secondes
+
+NOTES
+   - Ne connecte pas le depot a Netlify (chaque enregistrement relancerait un deploiement).
+   - Le jeton ne doit pas etre mis dans index.html ni partage hors des encadrants.
+   - Quand le jeton expire : en creer un nouveau et le redonner aux encadrants.
+   - Sauvegarde : telecharge data.json de temps en temps.
