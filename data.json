@@ -48,7 +48,7 @@
      "s": "ok",
      "q": "pc",
      "m": "manquant",
-     "f": "",
+     "f": "sans",
      "t": []
     },
     "5": {
@@ -347,6 +347,11 @@
      "t": 1797841219695,
      "u": "Anthony Mendes",
      "a": "RMY67299 : motif Manquant"
+    },
+    {
+     "t": 1797841223037,
+     "u": "Anthony Mendes",
+     "a": "RMY67299 : faux manquant sans"
     }
    ]
   },
