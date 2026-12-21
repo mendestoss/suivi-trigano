@@ -74,7 +74,7 @@
      "d": "2026-12-10",
      "s": "ok",
      "q": "pc",
-     "m": "",
+     "m": "manquant",
      "f": "",
      "t": []
     },
@@ -427,6 +427,11 @@
      "t": 1797841352901,
      "u": "Anthony Mendes",
      "a": "RMY67302 : qualité Pas com"
+    },
+    {
+     "t": 1797841356135,
+     "u": "Anthony Mendes",
+     "a": "RMY67302 : motif Manquant"
     }
    ]
   },
