@@ -192,7 +192,7 @@
      "s": "ok",
      "q": "pc",
      "m": "manquant",
-     "f": "avec",
+     "f": "sans",
      "t": []
     },
     "21": {
@@ -882,6 +882,11 @@
      "t": 1797841901353,
      "u": "Anthony Mendes",
      "a": "RMY67315 : faux manquant avec"
+    },
+    {
+     "t": 1797841902645,
+     "u": "Anthony Mendes",
+     "a": "RMY67315 : faux manquant sans"
     }
    ]
   },
