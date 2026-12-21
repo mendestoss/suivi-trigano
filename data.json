@@ -28,7 +28,7 @@
      "c": "RMY67297",
      "d": "2026-12-07",
      "s": "ok",
-     "q": "",
+     "q": "pc",
      "m": "",
      "f": "",
      "t": []
@@ -277,6 +277,11 @@
      "t": 1797841112951,
      "u": "Anthony Mendes",
      "a": "RMY67297 : sortie validée"
+    },
+    {
+     "t": 1797841114877,
+     "u": "Anthony Mendes",
+     "a": "RMY67297 : qualité Pas com"
     }
    ]
   },
