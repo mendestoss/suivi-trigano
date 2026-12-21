@@ -198,7 +198,7 @@
     "21": {
      "c": "RMY67316",
      "d": "2026-12-14",
-     "s": "ko",
+     "s": "ok",
      "q": "",
      "m": "",
      "f": "",
@@ -902,6 +902,11 @@
      "t": 1797841928637,
      "u": "Anthony Mendes",
      "a": "RMY67316 : sortie non validée"
+    },
+    {
+     "t": 1797841929927,
+     "u": "Anthony Mendes",
+     "a": "RMY67316 : sortie validée"
     }
    ]
   },
