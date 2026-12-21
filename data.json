@@ -135,7 +135,7 @@
     "14": {
      "c": "RMY67309",
      "d": "2026-12-10",
-     "s": "",
+     "s": "ko",
      "q": "pc",
      "m": "manquant",
      "f": "",
@@ -657,6 +657,11 @@
      "t": 1797841581274,
      "u": "Anthony Mendes",
      "a": "RMY67309 : motif Manquant"
+    },
+    {
+     "t": 1797841585878,
+     "u": "Anthony Mendes",
+     "a": "RMY67309 : sortie non validée"
     }
    ]
   },
