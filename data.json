@@ -91,7 +91,7 @@
      "c": "RMY67304",
      "d": "2026-12-11",
      "s": "ok",
-     "q": "",
+     "q": "pc",
      "m": "",
      "f": "",
      "t": []
@@ -487,6 +487,11 @@
      "t": 1797841421888,
      "u": "Anthony Mendes",
      "a": "RMY67304 : sortie validée"
+    },
+    {
+     "t": 1797841423342,
+     "u": "Anthony Mendes",
+     "a": "RMY67304 : qualité Pas com"
     }
    ]
   },
