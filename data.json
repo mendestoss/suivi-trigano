@@ -192,7 +192,7 @@
      "s": "ok",
      "q": "pc",
      "m": "manquant",
-     "f": "",
+     "f": "avec",
      "t": []
     },
     "21": {
@@ -877,6 +877,11 @@
      "t": 1797841899890,
      "u": "Anthony Mendes",
      "a": "RMY67315 : sortie validée"
+    },
+    {
+     "t": 1797841901353,
+     "u": "Anthony Mendes",
+     "a": "RMY67315 : faux manquant avec"
     }
    ]
   },
