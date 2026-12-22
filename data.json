@@ -1207,7 +1207,7 @@
      "s": "ok",
      "q": "com",
      "m": "",
-     "f": "",
+     "f": "sans",
      "t": []
     },
     "8": {
@@ -1481,6 +1481,11 @@
      "t": 1797936100905,
      "u": "Anthony Mendes",
      "a": "RMY67344 : sortie validée"
+    },
+    {
+     "t": 1797936102163,
+     "u": "Anthony Mendes",
+     "a": "RMY67344 : faux manquant sans"
     }
    ]
   }
